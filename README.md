@@ -5,7 +5,7 @@
 </h1>
 
 
-This repository contains the code necessary to reproduce **$\pi$-Fold** introduced in the [NeurIPS 2026 paper](https://openreview.net/forum?id=RM7NMWgQlH):
+This repository contains the code necessary to reproduce **$\pi$-Fold** introduced in the [NeurIPS 2026 paper](https://arxiv.org/abs/2612.11813v2):
 
 "Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning"
 
@@ -114,12 +114,10 @@ $\pi$-Fold is built on [Protenix](https://github.com/bytedance/Protenix), a trai
 
 ## Citing this work
 ```bibtex
-@inproceedings{
-  dang2026plausible,
+@article{dang2026plausible,
   title={Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning},
-  author={Tai Dang and Hieu Tran and Long-Hung Pham and Sang T. Truong and Edward A Pham and Jeffrey S. Glenn and Thang Luong},
-  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
-  year={2026},
-  url={https://openreview.net/forum?id=RM7NMWgQlH}
+  author={Dang, Tai and Tran, Hieu and Pham, Long-Hung and Truong, Sang T and Glenn, Jeffrey S and Pham, Edward A and Luong, Thang},
+  journal={arXiv preprint arXiv:2612.11813},
+  year={2026}
 }
 ```
